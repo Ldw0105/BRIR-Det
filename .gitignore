@@ -1,0 +1,29 @@
+# Confidential data, images, weights, and caches (never commit)
+dataset/
+training_cache/
+weights/
+results/
+runs/
+training/folds/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.pt
+*.pth
+*.onnx
+*.whl
+*.zip
+*.tar.gz
+*.csv
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
